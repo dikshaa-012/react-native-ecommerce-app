@@ -35,3 +35,8 @@ expo-env.d.ts
 
 # Metro
 .metro-health-check*
+
+.vscode/
+.claude/
+AGENTS.md
+CLAUDE.md
